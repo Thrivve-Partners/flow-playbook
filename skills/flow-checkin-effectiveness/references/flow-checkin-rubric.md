@@ -18,19 +18,24 @@ Detailed scoring criteria for evaluating standup transcripts against the Flow Ch
 ### What to Look For
 
 - Did anyone ask: "Is there anything you're working on that isn't on the board?"
-- Was the 30-minute rule mentioned or enforced? ("If it's taking 30 minutes or more of your time, it needs a ticket")
-- Did anyone mention work not on the board and create a ticket for it?
+- Where off-board work surfaced, was the **ownership test** applied? ("Is my system responsible for delivering this?")
+- If it was the team's own work (incident, service support, BAU) and took 30 minutes or more, was a ticket created?
+- If it was capacity lent to another team, was it acknowledged verbally and left off the board?
 - Does the check happen _before_ the board walk begins?
 
 ### Scoring
 
-- **1.0** — Invisible work explicitly checked before the board walk; 30-minute rule applied or implicitly understood; produces a response (even if the answer is "no")
+- **1.0** — Invisible work explicitly checked before the board walk; produces a response (even if the answer is "no"). Where off-board work surfaced, the ownership test was applied or the outcome was consistent with it
 - **0.5** — Question asked but at the wrong point (e.g., after the board walk), or mentioned without being systematically checked
 - **0.0** — Not addressed
 
+**Do not deduct** where the team declined to ticket work that belongs to another team's board. That is the correct outcome, not a missed one.
+
+**Do note as a coaching observation** (without deducting from this criterion) where a team ticketed lent capacity. The check itself happened, so the point stands, but the ownership test is the next thing to coach.
+
 ### Evidence to Capture
 
-Direct quotes showing the invisible work check (or absence). Note the position in the session (before or after the board walk).
+Direct quotes showing the invisible work check (or absence). Note the position in the session (before or after the board walk). Where off-board work surfaced, capture whose work it was, since that determines whether the ticket decision was right.
 
 ---
 

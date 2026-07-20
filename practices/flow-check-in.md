@@ -21,7 +21,7 @@ A common anti-pattern: the team opens the board, goes straight to the oldest ite
 |   |   |
 |---|---|
 |Artefact|What you're looking for|
-|**Kanban board (live)**|An honest picture of all in-flight work. If it isn't on the board, it doesn't exist in your flow data. Confirm it reflects reality before the check-in begins.|
+|**Kanban board (live)**|An honest picture of all in-flight work your system owns. If it's your work and it isn't on the board, it doesn't exist in your flow data. Confirm it reflects reality before the check-in begins.|
 |**Work Item Age chart**|**Approaching or past SLE**: items in the danger zone that need attention or a plan.  <br>**Stale items**: work that hasn't visibly moved in several days, regardless of where it sits against the SLE. These are the items most likely to become tomorrow's ageing problem.|
 |**Ticket details (as needed)**|Only pull these up when a specific item needs context, not as a default screen share for every ticket in turn.|
 
@@ -45,11 +45,28 @@ If any step is consistently running over, that's the signal, not a reason to all
 
 **Is there anything you're working on that isn't on it?**
 
-If yes, and you intend to work on it today, it gets a ticket before the check-in continues.
+If yes, one question decides what happens next.
 
-> **The rule:** if it takes 30 minutes or more of your time, it needs a ticket.
+> **The rule:** is my system responsible for delivering this?
+>
+> **Yes**, and it takes 30 minutes or more, it needs a ticket before the check-in continues.
+> **No**, you're lending capacity to another team, no ticket. Say it out loud and move on.
 
-This isn't bureaucracy. Work that isn't on the board doesn't exist in your flow data, your cycle times are understated, your WIP is higher than it looks, and your throughput is less reliable than you think. The goal is an honest picture of how the team's capacity is actually being spent.
+The 30 minutes is a threshold, not the test. Applied on its own it catches the wrong things.
+
+**When it is your work.** An incident on your services, a support request, BAU that lands on you. This is demand on your system, and if it stays off the board it doesn't exist in your flow data: your cycle times are understated, your WIP is higher than it looks, and your throughput is less reliable than you think. Ticket it, usually as a Service Support item, and let it count.
+
+**When it is someone else's work.** Your tester is helping another team finish *their* item. The value is theirs and it already exists on their board. Ticketing it here counts one unit of value twice and inflates both teams' throughput. One unit of value, one ticket, on the board that owns it.
+
+**Why the lent time doesn't need a ticket either.** The worry is usually predictability: if we don't record it, won't the forecast be wrong? It won't. We forecast off actual throughput, which is an outcome, not an input. If the team routinely loses time to other projects, that loss is already priced into the throughput it actually delivered. A ticket recording "three hours lent to Platform" adds nothing the forecast doesn't already have.
+
+There's a deeper reason too. An item created to carry someone's borrowed hours records whether a *person* was busy. That is utilisation tracking, and flow deliberately sets it aside in favour of flow efficiency over resource efficiency. We are not trying to show people are busy; we are trying to make work finish predictably.
+
+**A lower throughput from lending is honest, not a distortion.** You really did deliver less that week. There is nothing to correct, only a cause to name if you want to explain the dip. Double-counting the value is the distortion to guard against.
+
+**When lending is new or growing**, history hasn't caught up yet, and you'll see it without a capacity ticket: the throughput chart shifts down as a genuine signal, and work item age climbs as items wait on the borrowed people. The response is a normal flow response the team already owns, which is to review the WIP limits and lower them if the reduced capacity is real.
+
+**Visibility is not the same as a ticket.** If someone is out helping another team today, say so, so the team knows why an item isn't moving. That is transient awareness, which is what this step is for. It is different from a persistent board item carrying WIP, age, and throughput. Awareness in the conversation, yes. A ticket on the board, no.
 
 ## Step 1: What Are We Finishing Today?
 
@@ -194,7 +211,7 @@ These patterns belong in your flow review cadence. Note them, name them, and mov
 
 ## What Good Looks Like
 
-The check-in feels routine. **The right-hand side of the board empties before the left-hand side fills.** Work is moving. Blockers are named early and owned. Items that are ageing get attention before they become problems. The board is an honest picture of where capacity is actually going. The team leaves knowing what they can finish and what they can help land.
+The check-in feels routine. **The right-hand side of the board empties before the left-hand side fills.** Work is moving. Blockers are named early and owned. Items that are ageing get attention before they become problems. The board is an honest picture of the work the team's system owns, and nothing else. The team leaves knowing what they can finish and what they can help land.
 
 If the check-in regularly surfaces surprises, or if attention has quietly shifted to firefighting the oldest items while the last column stacks up, then the system needs attention, not a longer meeting.
 
