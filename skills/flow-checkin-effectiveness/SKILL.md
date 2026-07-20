@@ -47,7 +47,7 @@ Use this skill when you have:
 The skill evaluates standups against **10 criteria** totalling **10 points**, aligned to the Flow Check-In v1.4 running order:
 
 ### 1. Step 0 — Invisible Work Check (1 point)
-Did the team check for work not on the board before the board walk? Was the 30-minute rule applied?
+Did the team check for work not on the board before the board walk? Where off-board work surfaced, was the ownership test applied ("is my system responsible for delivering this?"), with the team's own work ticketed and capacity lent to other teams acknowledged but left off the board?
 
 ### 2. Step 1 — Finishing Focus / Right-to-Left Walk (1 point)
 Did the facilitator open the board walk with the last column (ready-for-release or equivalent) and work right-to-left? Was the framing about finishing and helping to land, not about ageing risk? A walk that opens with pace-percentile-ordered ageing items, or column-by-column from the left, does not meet the v1.4 Step 1 standard.
