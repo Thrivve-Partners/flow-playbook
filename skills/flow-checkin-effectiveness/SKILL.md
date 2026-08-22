@@ -156,7 +156,7 @@ Specific, actionable suggestions with references:
 ## How to Use This Skill
 
 1. **Read the standup transcript** (provided by user)
-2. **Read the Flow Check-In v1.4 guide** to refresh on standards (located at `01-Client-Intelligence/Reference/Standards/Flow Checkin v1.4.md`)
+2. **Read the Flow Check-In v1.4 guide** to refresh on standards (located at `01-Client-Intelligence/Reference/Standards/Flow Checkin/Flow Checkin v1.4.md`)
 3. **Evaluate transcript** against each criterion using the detailed rubric (see `references/flow-checkin-rubric.md`)
 4. **Capture evidence** (direct quotes) for each observation
 5. **Generate output** in the structure above
@@ -215,5 +215,5 @@ These demonstrate:
 
 ## References
 
-- **Flow Check-In v1.4** — The standards document defining all evaluation criteria (`01-Client-Intelligence/Reference/Standards/Flow Checkin v1.4.md`)
+- **Flow Check-In v1.4** — The standards document defining all evaluation criteria (`01-Client-Intelligence/Reference/Standards/Flow Checkin/Flow Checkin v1.4.md`)
 - **references/flow-checkin-rubric.md** — Detailed scoring criteria and examples for each evaluation area
